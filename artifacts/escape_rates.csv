@@ -1,0 +1,757 @@
+env_from,lattice,T_K,rate,hops
+O|Mg-|Zr-,Mg only (alpha 0.58),250,561248068724.9899,40414
+O|Mg-|Zr-,Mg only (alpha 0.58),300,1199025753935.9414,69169
+O|Mg-|Zr-,Mg only (alpha 0.58),350,2067542213593.149,102590
+O|Mg-|Zr-,Mg only (alpha 0.58),400,3141142475420.3447,131264
+O|Mg-|Zr-,Mg only (alpha 0.58),450,4326023692379.901,168165
+O|Mg-|Zr-,Mg only (alpha 0.58),500,5588443920615.646,202353
+O|Mg-|Zr-,Mg only (alpha 0.58),600,8200033841733.731,300499
+O|Mg-|Zr-,Mg only (alpha 0.58),700,10779934998214.021,377131
+O|Mg-|Zr-,Mg only (alpha 0.58),850,14428525998443.309,461348
+O|Mg-|Zr-,Zr in lattice (alpha 1.19),250,557157741972.8401,54085
+O|Mg-|Zr-,Zr in lattice (alpha 1.19),300,1200630720191.3933,56193
+O|Mg-|Zr-,Zr in lattice (alpha 1.19),350,2108316400262.6853,76773
+O|Mg-|Zr-,Zr in lattice (alpha 1.19),400,3133294905292.46,79401
+O|Mg-|Zr-,Zr in lattice (alpha 1.19),450,4298831829621.403,77171
+O|Mg-|Zr-,Zr in lattice (alpha 1.19),500,5619753678737.064,93599
+O|Mg-|Zr-,Zr in lattice (alpha 1.19),600,8187151896518.446,96220
+O|Mg-|Zr-,Zr in lattice (alpha 1.19),700,11050896745242.309,142767
+O|Mg-|Zr-,Zr in lattice (alpha 1.19),850,14406829488414.346,213491
+O|Mg-|Zr-,no Mg or Zr (alpha 1.0),250,555186259606.9099,296350
+O|Mg-|Zr-,no Mg or Zr (alpha 1.0),300,1199388063068.9417,292447
+O|Mg-|Zr-,no Mg or Zr (alpha 1.0),350,2083957210439.646,296059
+O|Mg-|Zr-,no Mg or Zr (alpha 1.0),400,3131542404571.522,287740
+O|Mg-|Zr-,no Mg or Zr (alpha 1.0),450,4329266071368.3027,287751
+O|Mg-|Zr-,no Mg or Zr (alpha 1.0),500,5575310917716.982,298035
+O|Mg-|Zr-,no Mg or Zr (alpha 1.0),600,8213980444503.046,315487
+O|Mg-|Zr-,no Mg or Zr (alpha 1.0),700,10766677141898.049,364258
+O|Mg-|Zr-,no Mg or Zr (alpha 1.0),850,14449797175074.086,445751
+O|Mg-|Zr-|vac,Mg only (alpha 0.58),250,277876063872.4093,150113
+O|Mg-|Zr-|vac,Mg only (alpha 0.58),300,601184138414.0654,159045
+O|Mg-|Zr-|vac,Mg only (alpha 0.58),350,1038431802274.7764,232001
+O|Mg-|Zr-|vac,Mg only (alpha 0.58),400,1577527667534.06,233378
+O|Mg-|Zr-|vac,Mg only (alpha 0.58),450,2171608949099.006,245417
+O|Mg-|Zr-|vac,Mg only (alpha 0.58),500,2836573348994.3696,197910
+O|Mg-|Zr-|vac,Mg only (alpha 0.58),600,4201836506759.36,149618
+O|Mg-|Zr-|vac,Mg only (alpha 0.58),700,5607100570531.391,110197
+O|Mg-|Zr-|vac,Mg only (alpha 0.58),850,7758882496497.003,59989
+O|Mg-|Zr-|vac,Zr in lattice (alpha 1.19),250,276734092910.96893,299491
+O|Mg-|Zr-|vac,Zr in lattice (alpha 1.19),300,599055129819.4313,311697
+O|Mg-|Zr-|vac,Zr in lattice (alpha 1.19),350,1041297026108.8217,349745
+O|Mg-|Zr-|vac,Zr in lattice (alpha 1.19),400,1570659280415.2922,394891
+O|Mg-|Zr-|vac,Zr in lattice (alpha 1.19),450,2171040726039.392,350433
+O|Mg-|Zr-|vac,Zr in lattice (alpha 1.19),500,2799904603988.081,388924
+O|Mg-|Zr-|vac,Zr in lattice (alpha 1.19),600,4090076630963.544,387370
+O|Mg-|Zr-|vac,Zr in lattice (alpha 1.19),700,5367508465198.898,329852
+O|Mg-|Zr-|vac,Zr in lattice (alpha 1.19),850,7254658381323.54,364609
+O|Mg-|Zr-|vac,no Mg or Zr (alpha 1.0),250,279032601788.65186,423650
+O|Mg-|Zr-|vac,no Mg or Zr (alpha 1.0),300,603255712557.4635,427553
+O|Mg-|Zr-|vac,no Mg or Zr (alpha 1.0),350,1044299871556.4614,423941
+O|Mg-|Zr-|vac,no Mg or Zr (alpha 1.0),400,1579037841650.6746,432260
+O|Mg-|Zr-|vac,no Mg or Zr (alpha 1.0),450,2176438169090.3506,432249
+O|Mg-|Zr-|vac,no Mg or Zr (alpha 1.0),500,2809447338244.078,421965
+O|Mg-|Zr-|vac,no Mg or Zr (alpha 1.0),600,4125205256000.794,404513
+O|Mg-|Zr-|vac,no Mg or Zr (alpha 1.0),700,5444283986889.928,355742
+O|Mg-|Zr-|vac,no Mg or Zr (alpha 1.0),850,7350537000645.995,274249
+O|Mg-|Zr1,Zr in lattice (alpha 1.19),250,43833581217.6993,5610825
+O|Mg-|Zr1,Zr in lattice (alpha 1.19),300,129251110266.43985,5366586
+O|Mg-|Zr1,Zr in lattice (alpha 1.19),350,279261334589.98315,5582473
+O|Mg-|Zr1,Zr in lattice (alpha 1.19),400,498503075449.79724,5600590
+O|Mg-|Zr1,Zr in lattice (alpha 1.19),450,782809637349.9701,5672577
+O|Mg-|Zr1,Zr in lattice (alpha 1.19),500,1121323010592.3455,5841857
+O|Mg-|Zr1,Zr in lattice (alpha 1.19),600,1938690257162.8284,5771742
+O|Mg-|Zr1,Zr in lattice (alpha 1.19),700,2865538210281.5806,5815239
+O|Mg-|Zr1,Zr in lattice (alpha 1.19),850,4423287588689.154,5589465
+O|Mg-|Zr1|vac,Zr in lattice (alpha 1.19),250,55461967946.729294,39165
+O|Mg-|Zr1|vac,Zr in lattice (alpha 1.19),300,170063996382.75443,39146
+O|Mg-|Zr1|vac,Zr in lattice (alpha 1.19),350,370726126714.1392,30420
+O|Mg-|Zr1|vac,Zr in lattice (alpha 1.19),400,670212781021.4001,25268
+O|Mg-|Zr1|vac,Zr in lattice (alpha 1.19),450,1065913424965.3491,29748
+O|Mg-|Zr1|vac,Zr in lattice (alpha 1.19),500,1528559509584.246,26198
+O|Mg-|Zr1|vac,Zr in lattice (alpha 1.19),600,2667732594837.499,35807
+O|Mg-|Zr1|vac,Zr in lattice (alpha 1.19),700,3963851730700.4644,31974
+O|Mg-|Zr1|vac,Zr in lattice (alpha 1.19),850,6173494723233.012,33693
+O|Mg-|Zr2,Zr in lattice (alpha 1.19),250,16459798329358.504,9996
+O|Mg-|Zr2,Zr in lattice (alpha 1.19),300,20417508499804.12,8209
+O|Mg-|Zr2,Zr in lattice (alpha 1.19),350,22386876788244.58,9138
+O|Mg-|Zr2,Zr in lattice (alpha 1.19),400,26249211333487.78,8911
+O|Mg-|Zr2,Zr in lattice (alpha 1.19),450,28334028188918.88,9599
+O|Mg-|Zr2,Zr in lattice (alpha 1.19),500,28577143439052.027,10410
+O|Mg-|Zr2,Zr in lattice (alpha 1.19),600,30578375332186.105,14275
+O|Mg-|Zr2,Zr in lattice (alpha 1.19),700,35218146660324.46,23540
+O|Mg-|Zr2,Zr in lattice (alpha 1.19),850,37059245033097.84,63544
+O|Mg-|Zr2|vac,Zr in lattice (alpha 1.19),250,284455213666.92975,19005
+O|Mg-|Zr2|vac,Zr in lattice (alpha 1.19),300,618256474444.795,25791
+O|Mg-|Zr2|vac,Zr in lattice (alpha 1.19),350,1083425088070.2516,34709
+O|Mg-|Zr2|vac,Zr in lattice (alpha 1.19),400,1634723406527.8516,33067
+O|Mg-|Zr2|vac,Zr in lattice (alpha 1.19),450,2237564616154.3066,44585
+O|Mg-|Zr2|vac,Zr in lattice (alpha 1.19),500,2878832606265.24,44671
+O|Mg-|Zr2|vac,Zr in lattice (alpha 1.19),600,4266642634877.0176,51531
+O|Mg-|Zr2|vac,Zr in lattice (alpha 1.19),700,5661386597185.647,57247
+O|Mg-|Zr2|vac,Zr in lattice (alpha 1.19),850,7630853972756.257,52288
+O|Mg-|Zr3,Zr in lattice (alpha 1.19),250,669589472497.7289,17906
+O|Mg-|Zr3,Zr in lattice (alpha 1.19),300,1458328401150.4915,13518
+O|Mg-|Zr3,Zr in lattice (alpha 1.19),350,2365864116064.042,16670
+O|Mg-|Zr3,Zr in lattice (alpha 1.19),400,3754508499350.2266,16249
+O|Mg-|Zr3,Zr in lattice (alpha 1.19),450,4909022772033.291,16675
+O|Mg-|Zr3,Zr in lattice (alpha 1.19),500,5841906562200.572,20417
+O|Mg-|Zr3,Zr in lattice (alpha 1.19),600,8709408985832.737,23234
+O|Mg-|Zr3,Zr in lattice (alpha 1.19),700,11279811612573.773,31209
+O|Mg-|Zr3,Zr in lattice (alpha 1.19),850,14105882773163.074,70275
+O|Mg-|Zr3|vac,Zr in lattice (alpha 1.19),250,276454694434.4981,97654
+O|Mg-|Zr3|vac,Zr in lattice (alpha 1.19),300,594566336501.2164,96405
+O|Mg-|Zr3|vac,Zr in lattice (alpha 1.19),350,1033804655144.801,115124
+O|Mg-|Zr3|vac,Zr in lattice (alpha 1.19),400,1570120536797.3225,95115
+O|Mg-|Zr3|vac,Zr in lattice (alpha 1.19),450,2178027554929.5005,112033
+O|Mg-|Zr3|vac,Zr in lattice (alpha 1.19),500,2813536705327.7373,128539
+O|Mg-|Zr3|vac,Zr in lattice (alpha 1.19),600,4112702693929.45,123400
+O|Mg-|Zr3|vac,Zr in lattice (alpha 1.19),700,5378886345948.331,124828
+O|Mg-|Zr3|vac,Zr in lattice (alpha 1.19),850,7236910573259.981,110983
+O|Mg1|Zr-,Mg only (alpha 0.58),250,12805978996397.72,1524409
+O|Mg1|Zr-,Mg only (alpha 0.58),300,15627920698452.285,1254196
+O|Mg1|Zr-,Mg only (alpha 0.58),350,18221985158401.812,1052307
+O|Mg1|Zr-,Mg only (alpha 0.58),400,20418122632244.363,963020
+O|Mg1|Zr-,Mg only (alpha 0.58),450,22520282369265.902,893797
+O|Mg1|Zr-,Mg only (alpha 0.58),500,24241538985565.176,889100
+O|Mg1|Zr-,Mg only (alpha 0.58),600,27457411579018.277,894708
+O|Mg1|Zr-,Mg only (alpha 0.58),700,29987263770379.67,890832
+O|Mg1|Zr-,Mg only (alpha 0.58),850,33249232050845.535,846480
+O|Mg1|Zr-,Zr in lattice (alpha 1.19),250,17674996799040.812,714699
+O|Mg1|Zr-,Zr in lattice (alpha 1.19),300,21304482878421.938,529461
+O|Mg1|Zr-,Zr in lattice (alpha 1.19),350,24637311907497.18,408361
+O|Mg1|Zr-,Zr in lattice (alpha 1.19),400,26983887830031.043,367294
+O|Mg1|Zr-,Zr in lattice (alpha 1.19),450,29503289229793.918,304920
+O|Mg1|Zr-,Zr in lattice (alpha 1.19),500,31146790828990.4,279575
+O|Mg1|Zr-,Zr in lattice (alpha 1.19),600,34727407291950.49,251040
+O|Mg1|Zr-,Zr in lattice (alpha 1.19),700,37116189786194.52,253449
+O|Mg1|Zr-,Zr in lattice (alpha 1.19),850,39723181301718.81,376384
+O|Mg1|Zr-|vac,Mg only (alpha 0.58),250,296423658814.13,181727
+O|Mg1|Zr-|vac,Mg only (alpha 0.58),300,656786680902.1759,200216
+O|Mg1|Zr-|vac,Mg only (alpha 0.58),350,1168667362202.3875,189517
+O|Mg1|Zr-|vac,Mg only (alpha 0.58),400,1819715996199.3228,178211
+O|Mg1|Zr-|vac,Mg only (alpha 0.58),450,2562127941873.8457,183634
+O|Mg1|Zr-|vac,Mg only (alpha 0.58),500,3383974044412.123,159476
+O|Mg1|Zr-|vac,Mg only (alpha 0.58),600,5189243216711.102,117677
+O|Mg1|Zr-|vac,Mg only (alpha 0.58),700,7110049310542.381,85506
+O|Mg1|Zr-|vac,Mg only (alpha 0.58),850,9889454544439.836,56263
+O|Mg1|Zr-|vac,Zr in lattice (alpha 1.19),250,279029678566.13214,359272
+O|Mg1|Zr-|vac,Zr in lattice (alpha 1.19),300,607731727519.0154,335722
+O|Mg1|Zr-|vac,Zr in lattice (alpha 1.19),350,1052318815937.6958,357683
+O|Mg1|Zr-|vac,Zr in lattice (alpha 1.19),400,1621660417589.7273,327042
+O|Mg1|Zr-|vac,Zr in lattice (alpha 1.19),450,2254231382689.4907,285363
+O|Mg1|Zr-|vac,Zr in lattice (alpha 1.19),500,2937572719071.3125,364896
+O|Mg1|Zr-|vac,Zr in lattice (alpha 1.19),600,4448933744036.342,330113
+O|Mg1|Zr-|vac,Zr in lattice (alpha 1.19),700,5965351944790.868,295974
+O|Mg1|Zr-|vac,Zr in lattice (alpha 1.19),850,8339472998849.869,279868
+O|Mg1|Zr1,Zr in lattice (alpha 1.19),250,44020362308.62556,1906160
+O|Mg1|Zr1,Zr in lattice (alpha 1.19),300,130326200017.2689,1906343
+O|Mg1|Zr1,Zr in lattice (alpha 1.19),350,283397251723.8475,1705898
+O|Mg1|Zr1,Zr in lattice (alpha 1.19),400,510290399401.44446,1718513
+O|Mg1|Zr1,Zr in lattice (alpha 1.19),450,808745593389.232,1671608
+O|Mg1|Zr1,Zr in lattice (alpha 1.19),500,1168120357310.7944,1717017
+O|Mg1|Zr1,Zr in lattice (alpha 1.19),600,2045804318436.6943,1689806
+O|Mg1|Zr1,Zr in lattice (alpha 1.19),700,3081480907378.649,1739187
+O|Mg1|Zr1,Zr in lattice (alpha 1.19),850,4826024378531.418,1726633
+O|Mg1|Zr1|vac,Zr in lattice (alpha 1.19),250,56580334301.60829,1702
+O|Mg1|Zr1|vac,Zr in lattice (alpha 1.19),300,165052679871.88144,1957
+O|Mg1|Zr1|vac,Zr in lattice (alpha 1.19),350,375642080419.8361,2255
+O|Mg1|Zr1|vac,Zr in lattice (alpha 1.19),400,647417068698.4983,3346
+O|Mg1|Zr1|vac,Zr in lattice (alpha 1.19),450,1039911903371.0542,1059
+O|Mg1|Zr1|vac,Zr in lattice (alpha 1.19),500,1508579308932.9326,2561
+O|Mg1|Zr1|vac,Zr in lattice (alpha 1.19),600,2645074489067.227,3891
+O|Mg1|Zr1|vac,Zr in lattice (alpha 1.19),700,4032648809424.875,1601
+O|Mg1|Zr1|vac,Zr in lattice (alpha 1.19),850,6162848278425.611,1815
+O|Mg1|Zr2,Zr in lattice (alpha 1.19),250,19774232888287.613,10087
+O|Mg1|Zr2,Zr in lattice (alpha 1.19),300,23748009753409.457,9217
+O|Mg1|Zr2,Zr in lattice (alpha 1.19),350,26638282485200.727,8294
+O|Mg1|Zr2,Zr in lattice (alpha 1.19),400,29810150019799.13,8565
+O|Mg1|Zr2,Zr in lattice (alpha 1.19),450,32193942207969.48,7240
+O|Mg1|Zr2,Zr in lattice (alpha 1.19),500,33162264905032.387,6959
+O|Mg1|Zr2,Zr in lattice (alpha 1.19),600,34784145670183.043,9350
+O|Mg1|Zr2,Zr in lattice (alpha 1.19),700,38514410567485.32,15535
+O|Mg1|Zr2,Zr in lattice (alpha 1.19),850,41287649935834.86,37856
+O|Mg1|Zr2|vac,Zr in lattice (alpha 1.19),250,299275610571.3062,7650
+O|Mg1|Zr2|vac,Zr in lattice (alpha 1.19),300,635607671047.5616,7524
+O|Mg1|Zr2|vac,Zr in lattice (alpha 1.19),350,1229833693767.5327,5300
+O|Mg1|Zr2|vac,Zr in lattice (alpha 1.19),400,1755621084538.5203,9433
+O|Mg1|Zr2|vac,Zr in lattice (alpha 1.19),450,2492108887644.477,9644
+O|Mg1|Zr2|vac,Zr in lattice (alpha 1.19),500,3189216189097.7065,12419
+O|Mg1|Zr2|vac,Zr in lattice (alpha 1.19),600,4886741720342.768,13879
+O|Mg1|Zr2|vac,Zr in lattice (alpha 1.19),700,6731003096761.451,13849
+O|Mg1|Zr2|vac,Zr in lattice (alpha 1.19),850,9095548695484.186,19991
+O|Mg1|Zr3,Zr in lattice (alpha 1.19),250,17773177477915.72,53512
+O|Mg1|Zr3,Zr in lattice (alpha 1.19),300,21480986897373.348,44818
+O|Mg1|Zr3,Zr in lattice (alpha 1.19),350,24312070851643.2,39486
+O|Mg1|Zr3,Zr in lattice (alpha 1.19),400,26724732839340.387,38401
+O|Mg1|Zr3,Zr in lattice (alpha 1.19),450,29295481768141.984,33005
+O|Mg1|Zr3,Zr in lattice (alpha 1.19),500,30949517889644.13,32524
+O|Mg1|Zr3,Zr in lattice (alpha 1.19),600,34090967413979.027,32592
+O|Mg1|Zr3,Zr in lattice (alpha 1.19),700,37078090180138.42,39793
+O|Mg1|Zr3,Zr in lattice (alpha 1.19),850,39960694429482.74,74954
+O|Mg1|Zr3|vac,Zr in lattice (alpha 1.19),250,280392425839.09204,69094
+O|Mg1|Zr3|vac,Zr in lattice (alpha 1.19),300,604139926178.2301,71664
+O|Mg1|Zr3|vac,Zr in lattice (alpha 1.19),350,1060627799187.6451,63670
+O|Mg1|Zr3|vac,Zr in lattice (alpha 1.19),400,1612698742353.2969,70329
+O|Mg1|Zr3|vac,Zr in lattice (alpha 1.19),450,2239798211309.803,78597
+O|Mg1|Zr3|vac,Zr in lattice (alpha 1.19),500,2952130781137.2456,72163
+O|Mg1|Zr3|vac,Zr in lattice (alpha 1.19),600,4421581581828.256,85744
+O|Mg1|Zr3|vac,Zr in lattice (alpha 1.19),700,5945242143378.018,64971
+O|Mg1|Zr3|vac,Zr in lattice (alpha 1.19),850,8416553382856.641,72384
+O|Mg2|Zr-,Mg only (alpha 0.58),250,8389825623846.643,356507
+O|Mg2|Zr-,Mg only (alpha 0.58),300,11166573108336.742,451530
+O|Mg2|Zr-,Mg only (alpha 0.58),350,13956338854422.398,513388
+O|Mg2|Zr-,Mg only (alpha 0.58),400,16469902211478.342,586018
+O|Mg2|Zr-,Mg only (alpha 0.58),450,18658320084754.945,653410
+O|Mg2|Zr-,Mg only (alpha 0.58),500,20734445728906.754,749248
+O|Mg2|Zr-,Mg only (alpha 0.58),600,24347287388796.473,934594
+O|Mg2|Zr-,Mg only (alpha 0.58),700,27179539355379.918,1089984
+O|Mg2|Zr-,Mg only (alpha 0.58),850,30756994794002.8,1225617
+O|Mg2|Zr-,Zr in lattice (alpha 1.19),250,19503156319975.953,98416
+O|Mg2|Zr-,Zr in lattice (alpha 1.19),300,22561612934814.605,119175
+O|Mg2|Zr-,Zr in lattice (alpha 1.19),350,25936057516615.26,134463
+O|Mg2|Zr-,Zr in lattice (alpha 1.19),400,28251850809976.04,145112
+O|Mg2|Zr-,Zr in lattice (alpha 1.19),450,29909877419866.77,161861
+O|Mg2|Zr-,Zr in lattice (alpha 1.19),500,32134499101746.305,169165
+O|Mg2|Zr-,Zr in lattice (alpha 1.19),600,35593673986435.125,192621
+O|Mg2|Zr-,Zr in lattice (alpha 1.19),700,37310961708849.03,244537
+O|Mg2|Zr-,Zr in lattice (alpha 1.19),850,39865954248963.45,437266
+O|Mg2|Zr-|vac,Mg only (alpha 0.58),250,279839946117.7363,731263
+O|Mg2|Zr-|vac,Mg only (alpha 0.58),300,609116607712.2183,768846
+O|Mg2|Zr-|vac,Mg only (alpha 0.58),350,1062388003117.6398,758881
+O|Mg2|Zr-|vac,Mg only (alpha 0.58),400,1622296257044.384,735505
+O|Mg2|Zr-|vac,Mg only (alpha 0.58),450,2259896175093.768,677415
+O|Mg2|Zr-|vac,Mg only (alpha 0.58),500,2949135599765.173,624671
+O|Mg2|Zr-|vac,Mg only (alpha 0.58),600,4465791039200.795,439459
+O|Mg2|Zr-|vac,Mg only (alpha 0.58),700,6018298519480.6455,303349
+O|Mg2|Zr-|vac,Mg only (alpha 0.58),850,8489092909641.729,192198
+O|Mg2|Zr-|vac,Zr in lattice (alpha 1.19),250,277487046999.2878,888956
+O|Mg2|Zr-|vac,Zr in lattice (alpha 1.19),300,600877979353.5377,863916
+O|Mg2|Zr-|vac,Zr in lattice (alpha 1.19),350,1039262629846.2373,928954
+O|Mg2|Zr-|vac,Zr in lattice (alpha 1.19),400,1575968582622.3728,871765
+O|Mg2|Zr-|vac,Zr in lattice (alpha 1.19),450,2173271749227.6965,819313
+O|Mg2|Zr-|vac,Zr in lattice (alpha 1.19),500,2802072868285.282,895783
+O|Mg2|Zr-|vac,Zr in lattice (alpha 1.19),600,4131148094375.8022,837023
+O|Mg2|Zr-|vac,Zr in lattice (alpha 1.19),700,5489501179230.182,757041
+O|Mg2|Zr-|vac,Zr in lattice (alpha 1.19),850,7423254359145.15,751545
+O|Mg2|Zr1,Zr in lattice (alpha 1.19),250,43831616373.5366,6393638
+O|Mg2|Zr1,Zr in lattice (alpha 1.19),300,129382250752.80801,6504237
+O|Mg2|Zr1,Zr in lattice (alpha 1.19),350,280177132833.77844,6385204
+O|Mg2|Zr1,Zr in lattice (alpha 1.19),400,499721670047.5825,6411384
+O|Mg2|Zr1,Zr in lattice (alpha 1.19),450,786366044029.7736,6398206
+O|Mg2|Zr1,Zr in lattice (alpha 1.19),500,1126991150353.8193,6286657
+O|Mg2|Zr1,Zr in lattice (alpha 1.19),600,1941943079662.6045,6191877
+O|Mg2|Zr1,Zr in lattice (alpha 1.19),700,2887108793644.283,6116385
+O|Mg2|Zr1,Zr in lattice (alpha 1.19),850,4445453686076.509,5829250
+O|Mg2|Zr1|vac,Zr in lattice (alpha 1.19),250,60312290182.17212,24293
+O|Mg2|Zr1|vac,Zr in lattice (alpha 1.19),300,183680947546.32977,28124
+O|Mg2|Zr1|vac,Zr in lattice (alpha 1.19),350,408642288163.3466,21961
+O|Mg2|Zr1|vac,Zr in lattice (alpha 1.19),400,721598201714.945,24088
+O|Mg2|Zr1|vac,Zr in lattice (alpha 1.19),450,1217945967413.2546,24976
+O|Mg2|Zr1|vac,Zr in lattice (alpha 1.19),500,1715409411439.715,22300
+O|Mg2|Zr1|vac,Zr in lattice (alpha 1.19),600,2955088487838.852,25356
+O|Mg2|Zr1|vac,Zr in lattice (alpha 1.19),700,4528085261130.413,22017
+O|Mg2|Zr1|vac,Zr in lattice (alpha 1.19),850,6796139580132.984,26050
+O|Mg2|Zr2,Zr in lattice (alpha 1.19),250,19645364530349.25,6692
+O|Mg2|Zr2,Zr in lattice (alpha 1.19),300,23847086636957.01,8803
+O|Mg2|Zr2,Zr in lattice (alpha 1.19),350,30182199280857.773,8307
+O|Mg2|Zr2,Zr in lattice (alpha 1.19),400,30368420431968.957,9310
+O|Mg2|Zr2,Zr in lattice (alpha 1.19),450,32471326654917.527,9081
+O|Mg2|Zr2,Zr in lattice (alpha 1.19),500,35010965225742.4,9743
+O|Mg2|Zr2,Zr in lattice (alpha 1.19),600,37852063275753.01,14575
+O|Mg2|Zr2,Zr in lattice (alpha 1.19),700,40345967484536.08,25715
+O|Mg2|Zr2,Zr in lattice (alpha 1.19),850,41964884820757.72,64051
+O|Mg2|Zr2|vac,Zr in lattice (alpha 1.19),250,282258859394.01495,24354
+O|Mg2|Zr2|vac,Zr in lattice (alpha 1.19),300,618364553431.5355,32954
+O|Mg2|Zr2|vac,Zr in lattice (alpha 1.19),350,1100077107299.053,32743
+O|Mg2|Zr2|vac,Zr in lattice (alpha 1.19),400,1637027724757.4475,41424
+O|Mg2|Zr2|vac,Zr in lattice (alpha 1.19),450,2254574947695.8135,50226
+O|Mg2|Zr2|vac,Zr in lattice (alpha 1.19),500,2971870080026.1157,46083
+O|Mg2|Zr2|vac,Zr in lattice (alpha 1.19),600,4303936029486.0264,55780
+O|Mg2|Zr2|vac,Zr in lattice (alpha 1.19),700,5782110087527.833,51457
+O|Mg2|Zr2|vac,Zr in lattice (alpha 1.19),850,7881092333445.214,66540
+O|Mg2|Zr3,Zr in lattice (alpha 1.19),250,17620596944099.484,39397
+O|Mg2|Zr3,Zr in lattice (alpha 1.19),300,22259639217976.457,45269
+O|Mg2|Zr3,Zr in lattice (alpha 1.19),350,25481607737647.94,44929
+O|Mg2|Zr3,Zr in lattice (alpha 1.19),400,27388886439960.297,46934
+O|Mg2|Zr3,Zr in lattice (alpha 1.19),450,28469112535519.902,45296
+O|Mg2|Zr3,Zr in lattice (alpha 1.19),500,30987845624720.117,47397
+O|Mg2|Zr3,Zr in lattice (alpha 1.19),600,34528550486136.28,53160
+O|Mg2|Zr3,Zr in lattice (alpha 1.19),700,36523705247357.19,68695
+O|Mg2|Zr3,Zr in lattice (alpha 1.19),850,38740881255550.37,141313
+O|Mg2|Zr3|vac,Zr in lattice (alpha 1.19),250,278945133208.8293,145298
+O|Mg2|Zr3|vac,Zr in lattice (alpha 1.19),300,601071162795.963,158991
+O|Mg2|Zr3|vac,Zr in lattice (alpha 1.19),350,1044916829151.3448,138653
+O|Mg2|Zr3|vac,Zr in lattice (alpha 1.19),400,1588414079390.233,154372
+O|Mg2|Zr3|vac,Zr in lattice (alpha 1.19),450,2175143642062.0989,172533
+O|Mg2|Zr3|vac,Zr in lattice (alpha 1.19),500,2811970207900.0835,167189
+O|Mg2|Zr3|vac,Zr in lattice (alpha 1.19),600,4152091179920.8687,162278
+O|Mg2|Zr3|vac,Zr in lattice (alpha 1.19),700,5537385040909.693,138373
+O|Mg2|Zr3|vac,Zr in lattice (alpha 1.19),850,7445491911250.444,149764
+O|Mg3|Zr-,Mg only (alpha 0.58),250,1981232617761.3816,94764
+O|Mg3|Zr-,Mg only (alpha 0.58),300,3177045783986.2466,134255
+O|Mg3|Zr-,Mg only (alpha 0.58),350,4480909721807.192,171262
+O|Mg3|Zr-,Mg only (alpha 0.58),400,5961635961101.356,210310
+O|Mg3|Zr-,Mg only (alpha 0.58),450,7570765556128.393,250127
+O|Mg3|Zr-,Mg only (alpha 0.58),500,9039001900596.86,299222
+O|Mg3|Zr-,Mg only (alpha 0.58),600,11968053100195.648,414327
+O|Mg3|Zr-,Mg only (alpha 0.58),700,14772502868144.62,512490
+O|Mg3|Zr-,Mg only (alpha 0.58),850,18520605931678.91,621232
+O|Mg3|Zr-,Zr in lattice (alpha 1.19),250,4418755690502.118,33334
+O|Mg3|Zr-,Zr in lattice (alpha 1.19),300,6007463011156.125,42054
+O|Mg3|Zr-,Zr in lattice (alpha 1.19),350,7841635636127.648,47064
+O|Mg3|Zr-,Zr in lattice (alpha 1.19),400,9556128889362.855,49216
+O|Mg3|Zr-,Zr in lattice (alpha 1.19),450,11278433406996.953,56940
+O|Mg3|Zr-,Zr in lattice (alpha 1.19),500,12515137402190.045,63035
+O|Mg3|Zr-,Zr in lattice (alpha 1.19),600,15822551477874.03,76261
+O|Mg3|Zr-,Zr in lattice (alpha 1.19),700,18563379150178.156,97935
+O|Mg3|Zr-,Zr in lattice (alpha 1.19),850,22043637644024.78,181028
+O|Mg3|Zr-|vac,Mg only (alpha 0.58),250,279262146210.5071,520803
+O|Mg3|Zr-|vac,Mg only (alpha 0.58),300,602625199243.8867,562743
+O|Mg3|Zr-|vac,Mg only (alpha 0.58),350,1046422256252.6183,580054
+O|Mg3|Zr-|vac,Mg only (alpha 0.58),400,1591531352224.24,562294
+O|Mg3|Zr-|vac,Mg only (alpha 0.58),450,2210182949439.744,528035
+O|Mg3|Zr-|vac,Mg only (alpha 0.58),500,2863318055275.992,478020
+O|Mg3|Zr-|vac,Mg only (alpha 0.58),600,4272370414774.637,349118
+O|Mg3|Zr-|vac,Mg only (alpha 0.58),700,5750665742295.031,230511
+O|Mg3|Zr-|vac,Mg only (alpha 0.58),850,7951215039635.577,136873
+O|Mg3|Zr-|vac,Zr in lattice (alpha 1.19),250,277048838821.44653,338467
+O|Mg3|Zr-|vac,Zr in lattice (alpha 1.19),300,599682708737.499,394200
+O|Mg3|Zr-|vac,Zr in lattice (alpha 1.19),350,1040586894940.0828,392244
+O|Mg3|Zr-|vac,Zr in lattice (alpha 1.19),400,1571230254636.7375,393439
+O|Mg3|Zr-|vac,Zr in lattice (alpha 1.19),450,2169972433435.4885,381303
+O|Mg3|Zr-|vac,Zr in lattice (alpha 1.19),500,2803193084035.098,368825
+O|Mg3|Zr-|vac,Zr in lattice (alpha 1.19),600,4106568937554.348,381590
+O|Mg3|Zr-|vac,Zr in lattice (alpha 1.19),700,5382139624022.256,362070
+O|Mg3|Zr-|vac,Zr in lattice (alpha 1.19),850,7268981024461.518,338802
+O|Mg3|Zr1,Zr in lattice (alpha 1.19),250,43973449502.961266,4215964
+O|Mg3|Zr1,Zr in lattice (alpha 1.19),300,129556273222.32518,4453421
+O|Mg3|Zr1,Zr in lattice (alpha 1.19),350,279757782289.6786,4529681
+O|Mg3|Zr1,Zr in lattice (alpha 1.19),400,500535946227.18005,4524650
+O|Mg3|Zr1,Zr in lattice (alpha 1.19),450,785550082649.3416,4616224
+O|Mg3|Zr1,Zr in lattice (alpha 1.19),500,1123443809568.579,4337399
+O|Mg3|Zr1,Zr in lattice (alpha 1.19),600,1943512897018.158,4506544
+O|Mg3|Zr1,Zr in lattice (alpha 1.19),700,2875088620881.205,4536495
+O|Mg3|Zr1,Zr in lattice (alpha 1.19),850,4428074681357.576,4280783
+O|Mg3|Zr1|vac,Zr in lattice (alpha 1.19),250,56555789963.38576,12980
+O|Mg3|Zr1|vac,Zr in lattice (alpha 1.19),300,176499173401.02917,10760
+O|Mg3|Zr1|vac,Zr in lattice (alpha 1.19),350,381445825521.3353,14091
+O|Mg3|Zr1|vac,Zr in lattice (alpha 1.19),400,681312837738.038,16223
+O|Mg3|Zr1|vac,Zr in lattice (alpha 1.19),450,1092314777399.7424,13740
+O|Mg3|Zr1|vac,Zr in lattice (alpha 1.19),500,1598557214625.4038,17357
+O|Mg3|Zr1|vac,Zr in lattice (alpha 1.19),600,2746687708851.4414,16959
+O|Mg3|Zr1|vac,Zr in lattice (alpha 1.19),700,4102303458771.1655,13931
+O|Mg3|Zr1|vac,Zr in lattice (alpha 1.19),850,6322929798046.429,14147
+O|Mg3|Zr2,Zr in lattice (alpha 1.19),250,18112214537175.92,4859
+O|Mg3|Zr2,Zr in lattice (alpha 1.19),300,21441262365492.277,6047
+O|Mg3|Zr2,Zr in lattice (alpha 1.19),350,23717328183151.69,6377
+O|Mg3|Zr2,Zr in lattice (alpha 1.19),400,27590255685770.68,6081
+O|Mg3|Zr2,Zr in lattice (alpha 1.19),450,30044060839076.26,6754
+O|Mg3|Zr2,Zr in lattice (alpha 1.19),500,31084635224160.977,7254
+O|Mg3|Zr2,Zr in lattice (alpha 1.19),600,35425153804859.44,9796
+O|Mg3|Zr2,Zr in lattice (alpha 1.19),700,35636816554487.81,18299
+O|Mg3|Zr2,Zr in lattice (alpha 1.19),850,38307193670022.2,46787
+O|Mg3|Zr2|vac,Zr in lattice (alpha 1.19),250,279241822674.2001,16004
+O|Mg3|Zr2|vac,Zr in lattice (alpha 1.19),300,630775610447.5825,18021
+O|Mg3|Zr2|vac,Zr in lattice (alpha 1.19),350,1103645432860.9595,15011
+O|Mg3|Zr2|vac,Zr in lattice (alpha 1.19),400,1672075247805.4282,16033
+O|Mg3|Zr2|vac,Zr in lattice (alpha 1.19),450,2266814288144.7373,26912
+O|Mg3|Zr2|vac,Zr in lattice (alpha 1.19),500,2946005435582.6113,24252
+O|Mg3|Zr2|vac,Zr in lattice (alpha 1.19),600,4324533825265.4414,32304
+O|Mg3|Zr2|vac,Zr in lattice (alpha 1.19),700,5744594263508.171,36120
+O|Mg3|Zr2|vac,Zr in lattice (alpha 1.19),850,7852247607057.466,33553
+O|Mg3|Zr3,Zr in lattice (alpha 1.19),250,4502007306826.891,15872
+O|Mg3|Zr3,Zr in lattice (alpha 1.19),300,8079208572455.844,16742
+O|Mg3|Zr3,Zr in lattice (alpha 1.19),350,9336141601041.775,17527
+O|Mg3|Zr3,Zr in lattice (alpha 1.19),400,10721023640875.027,15824
+O|Mg3|Zr3,Zr in lattice (alpha 1.19),450,11748542587848.957,16532
+O|Mg3|Zr3,Zr in lattice (alpha 1.19),500,13192611135385.143,16213
+O|Mg3|Zr3,Zr in lattice (alpha 1.19),600,16422570474050.29,21649
+O|Mg3|Zr3,Zr in lattice (alpha 1.19),700,17983050164444.996,29156
+O|Mg3|Zr3,Zr in lattice (alpha 1.19),850,20969010288621.312,60856
+O|Mg3|Zr3|vac,Zr in lattice (alpha 1.19),250,275968379324.01,71173
+O|Mg3|Zr3|vac,Zr in lattice (alpha 1.19),300,596067671962.7911,73035
+O|Mg3|Zr3|vac,Zr in lattice (alpha 1.19),350,1051129523103.4576,76792
+O|Mg3|Zr3|vac,Zr in lattice (alpha 1.19),400,1572453184333.3994,77730
+O|Mg3|Zr3|vac,Zr in lattice (alpha 1.19),450,2171852068489.4165,95846
+O|Mg3|Zr3|vac,Zr in lattice (alpha 1.19),500,2798787435135.017,78619
+O|Mg3|Zr3|vac,Zr in lattice (alpha 1.19),600,4081453626915.7524,102233
+O|Mg3|Zr3|vac,Zr in lattice (alpha 1.19),700,5374368460949.5,100759
+O|Mg3|Zr3|vac,Zr in lattice (alpha 1.19),850,7419748533357.172,90032
+T|Mg-|Zr-,Mg only (alpha 0.58),250,32545083720.82041,64792
+T|Mg-|Zr-,Mg only (alpha 0.58),300,102420880323.2205,114874
+T|Mg-|Zr-,Mg only (alpha 0.58),350,228451422379.44617,173212
+T|Mg-|Zr-,Mg only (alpha 0.58),400,419248482958.4085,230605
+T|Mg-|Zr-,Mg only (alpha 0.58),450,674089992885.352,297023
+T|Mg-|Zr-,Mg only (alpha 0.58),500,982395102556.832,370998
+T|Mg-|Zr-,Mg only (alpha 0.58),600,1729060018256.0356,556187
+T|Mg-|Zr-,Mg only (alpha 0.58),700,2552793377976.9165,712001
+T|Mg-|Zr-,Mg only (alpha 0.58),850,3883101044183.0806,892537
+T|Mg-|Zr-,Zr in lattice (alpha 1.19),250,35228015537.848595,67260
+T|Mg-|Zr-,Zr in lattice (alpha 1.19),300,106751344171.58398,71449
+T|Mg-|Zr-,Zr in lattice (alpha 1.19),350,243797010352.4216,98191
+T|Mg-|Zr-,Zr in lattice (alpha 1.19),400,443075862723.00806,104639
+T|Mg-|Zr-,Zr in lattice (alpha 1.19),450,708686501703.5955,108064
+T|Mg-|Zr-,Zr in lattice (alpha 1.19),500,1027596768838.217,133010
+T|Mg-|Zr-,Zr in lattice (alpha 1.19),600,1817208970069.949,150160
+T|Mg-|Zr-,Zr in lattice (alpha 1.19),700,2666937121930.848,220890
+T|Mg-|Zr-,Zr in lattice (alpha 1.19),850,4141208136121.56,383466
+T|Mg-|Zr-,no Mg or Zr (alpha 1.0),250,33109466970.696507,296565
+T|Mg-|Zr-,no Mg or Zr (alpha 1.0),300,102325690269.4023,292672
+T|Mg-|Zr-,no Mg or Zr (alpha 1.0),350,228422685078.70804,296306
+T|Mg-|Zr-,no Mg or Zr (alpha 1.0),400,415744363632.7683,288035
+T|Mg-|Zr-,no Mg or Zr (alpha 1.0),450,662496600389.709,288080
+T|Mg-|Zr-,no Mg or Zr (alpha 1.0),500,964604785666.5155,298440
+T|Mg-|Zr-,no Mg or Zr (alpha 1.0),600,1699399788825.3523,316303
+T|Mg-|Zr-,no Mg or Zr (alpha 1.0),700,2529190953256.7188,365577
+T|Mg-|Zr-,no Mg or Zr (alpha 1.0),850,3869055352415.044,448203
+T|Mg-|Zr-|vac,Mg only (alpha 0.58),250,25043033080.19389,583597
+T|Mg-|Zr-|vac,Mg only (alpha 0.58),300,77207188940.73524,624197
+T|Mg-|Zr-|vac,Mg only (alpha 0.58),350,172024491148.62363,716277
+T|Mg-|Zr-|vac,Mg only (alpha 0.58),400,312993927713.1252,702316
+T|Mg-|Zr-|vac,Mg only (alpha 0.58),450,499147927151.2743,687545
+T|Mg-|Zr-|vac,Mg only (alpha 0.58),500,727577638578.3452,597698
+T|Mg-|Zr-|vac,Mg only (alpha 0.58),600,1286034574940.0085,435396
+T|Mg-|Zr-|vac,Mg only (alpha 0.58),700,1918708094548.6963,293537
+T|Mg-|Zr-|vac,Mg only (alpha 0.58),850,2958041285176.4395,165509
+T|Mg-|Zr-|vac,Zr in lattice (alpha 1.19),250,24890130193.388634,729946
+T|Mg-|Zr-|vac,Zr in lattice (alpha 1.19),300,76710692822.33537,796100
+T|Mg-|Zr-|vac,Zr in lattice (alpha 1.19),350,171270121417.72678,847941
+T|Mg-|Zr-|vac,Zr in lattice (alpha 1.19),400,311384852851.8441,884940
+T|Mg-|Zr-|vac,Zr in lattice (alpha 1.19),450,496171280946.83044,857134
+T|Mg-|Zr-|vac,Zr in lattice (alpha 1.19),500,722408864875.6302,890847
+T|Mg-|Zr-|vac,Zr in lattice (alpha 1.19),600,1274747817288.0596,913406
+T|Mg-|Zr-|vac,Zr in lattice (alpha 1.19),700,1897816578457.0344,829293
+T|Mg-|Zr-|vac,Zr in lattice (alpha 1.19),850,2896140368649.6006,822924
+T|Mg-|Zr-|vac,no Mg or Zr (alpha 1.0),250,24906544617.858932,423435
+T|Mg-|Zr-|vac,no Mg or Zr (alpha 1.0),300,77091120734.34,427328
+T|Mg-|Zr-|vac,no Mg or Zr (alpha 1.0),350,171833052807.86084,423694
+T|Mg-|Zr-|vac,no Mg or Zr (alpha 1.0),400,312138825147.07916,431965
+T|Mg-|Zr-|vac,no Mg or Zr (alpha 1.0),450,498684311654.8501,431920
+T|Mg-|Zr-|vac,no Mg or Zr (alpha 1.0),500,723235706080.834,421560
+T|Mg-|Zr-|vac,no Mg or Zr (alpha 1.0),600,1278053821344.5107,403697
+T|Mg-|Zr-|vac,no Mg or Zr (alpha 1.0),700,1896622966204.9348,354423
+T|Mg-|Zr-|vac,no Mg or Zr (alpha 1.0),850,2909221076245.156,271797
+T|Mg-|Zr1,Zr in lattice (alpha 1.19),250,161232589250.20593,9193924
+T|Mg-|Zr1,Zr in lattice (alpha 1.19),300,365532059236.5302,9201258
+T|Mg-|Zr1,Zr in lattice (alpha 1.19),350,653180912704.581,9468606
+T|Mg-|Zr1,Zr in lattice (alpha 1.19),400,1006213420004.8536,9413844
+T|Mg-|Zr1,Zr in lattice (alpha 1.19),450,1413190221929.878,9611749
+T|Mg-|Zr1,Zr in lattice (alpha 1.19),500,1848111813594.6316,9490543
+T|Mg-|Zr1,Zr in lattice (alpha 1.19),600,2792624798393.957,9568303
+T|Mg-|Zr1,Zr in lattice (alpha 1.19),700,3711590725721.2944,9532762
+T|Mg-|Zr1,Zr in lattice (alpha 1.19),850,5048931281595.257,8919871
+T|Mg-|Zr1|vac,Zr in lattice (alpha 1.19),250,165671419193.97974,25866
+T|Mg-|Zr1|vac,Zr in lattice (alpha 1.19),300,385408781312.92114,23532
+T|Mg-|Zr1|vac,Zr in lattice (alpha 1.19),350,691391937239.9839,21960
+T|Mg-|Zr1|vac,Zr in lattice (alpha 1.19),400,1073789186766.3259,21483
+T|Mg-|Zr1|vac,Zr in lattice (alpha 1.19),450,1526850723203.8816,20382
+T|Mg-|Zr1|vac,Zr in lattice (alpha 1.19),500,2009544580624.0876,21140
+T|Mg-|Zr1|vac,Zr in lattice (alpha 1.19),600,3097897831014.2397,25382
+T|Mg-|Zr1|vac,Zr in lattice (alpha 1.19),700,4213742625898.5303,22758
+T|Mg-|Zr1|vac,Zr in lattice (alpha 1.19),850,5881063230226.886,23879
+T|Mg-|Zr2,Zr in lattice (alpha 1.19),250,3004566680821.9287,5293
+T|Mg-|Zr2,Zr in lattice (alpha 1.19),300,3097152871869.41,6494
+T|Mg-|Zr2,Zr in lattice (alpha 1.19),350,3602144043231.459,9616
+T|Mg-|Zr2,Zr in lattice (alpha 1.19),400,4088700436926.506,16078
+T|Mg-|Zr2,Zr in lattice (alpha 1.19),450,4098622860856.3506,30079
+T|Mg-|Zr2,Zr in lattice (alpha 1.19),500,4649936483750.255,48737
+T|Mg-|Zr2,Zr in lattice (alpha 1.19),600,5060818683328.104,111356
+T|Mg-|Zr2,Zr in lattice (alpha 1.19),700,5337468951833.993,208231
+T|Mg-|Zr2,Zr in lattice (alpha 1.19),850,5916748071458.309,393933
+T|Mg-|Zr2|vac,Zr in lattice (alpha 1.19),250,131297652864.17325,16380
+T|Mg-|Zr2|vac,Zr in lattice (alpha 1.19),300,284270585409.94464,18396
+T|Mg-|Zr2|vac,Zr in lattice (alpha 1.19),350,488170844809.97925,18451
+T|Mg-|Zr2|vac,Zr in lattice (alpha 1.19),400,772815073455.803,18503
+T|Mg-|Zr2|vac,Zr in lattice (alpha 1.19),450,1085387418911.201,23326
+T|Mg-|Zr2|vac,Zr in lattice (alpha 1.19),500,1423488317131.9512,23053
+T|Mg-|Zr2|vac,Zr in lattice (alpha 1.19),600,2235477281832.894,30703
+T|Mg-|Zr2|vac,Zr in lattice (alpha 1.19),700,3097808264041.4883,31302
+T|Mg-|Zr2|vac,Zr in lattice (alpha 1.19),850,4328045937613.894,33568
+T|Mg-|Zr3,Zr in lattice (alpha 1.19),250,693639367.6703235,31028
+T|Mg-|Zr3,Zr in lattice (alpha 1.19),300,3958592780.046755,26140
+T|Mg-|Zr3,Zr in lattice (alpha 1.19),350,14407288799.844831,29361
+T|Mg-|Zr3,Zr in lattice (alpha 1.19),400,37601272045.099594,27311
+T|Mg-|Zr3,Zr in lattice (alpha 1.19),450,79621828735.67851,27991
+T|Mg-|Zr3,Zr in lattice (alpha 1.19),500,140982113891.68982,29877
+T|Mg-|Zr3,Zr in lattice (alpha 1.19),600,343942426896.635,36109
+T|Mg-|Zr3,Zr in lattice (alpha 1.19),700,655356226504.7792,51088
+T|Mg-|Zr3,Zr in lattice (alpha 1.19),850,1256257814535.9634,113104
+T|Mg-|Zr3|vac,Zr in lattice (alpha 1.19),250,24849577554.049442,34414
+T|Mg-|Zr3|vac,Zr in lattice (alpha 1.19),300,76730532454.77324,40105
+T|Mg-|Zr3|vac,Zr in lattice (alpha 1.19),350,173087711327.79727,46755
+T|Mg-|Zr3|vac,Zr in lattice (alpha 1.19),400,319170353639.01874,45752
+T|Mg-|Zr3|vac,Zr in lattice (alpha 1.19),450,499425426711.79193,62451
+T|Mg-|Zr3|vac,Zr in lattice (alpha 1.19),500,719202055618.6312,60474
+T|Mg-|Zr3|vac,Zr in lattice (alpha 1.19),600,1282371201424.7905,69535
+T|Mg-|Zr3|vac,Zr in lattice (alpha 1.19),700,1891200858910.0596,74702
+T|Mg-|Zr3|vac,Zr in lattice (alpha 1.19),850,2890678069048.66,65546
+T|Mg1|Zr-,Mg only (alpha 0.58),250,186520319.47988287,1443555
+T|Mg1|Zr-,Mg only (alpha 0.58),300,1362238503.0679107,1166353
+T|Mg1|Zr-,Mg only (alpha 0.58),350,5648790093.948086,962368
+T|Mg1|Zr-,Mg only (alpha 0.58),400,16438673271.158829,868661
+T|Mg1|Zr-,Mg only (alpha 0.58),450,37720795977.9443,795976
+T|Mg1|Zr-,Mg only (alpha 0.58),500,73251171478.2473,776549
+T|Mg1|Zr-,Mg only (alpha 0.58),600,197712808557.44266,757467
+T|Mg1|Zr-,Mg only (alpha 0.58),700,397051945814.6963,734844
+T|Mg1|Zr-,Mg only (alpha 0.58),850,836157349795.8171,675730
+T|Mg1|Zr-,Zr in lattice (alpha 1.19),250,895072.66802294,512653
+T|Mg1|Zr-,Zr in lattice (alpha 1.19),300,15736449.251415985,376964
+T|Mg1|Zr-,Zr in lattice (alpha 1.19),350,123440338.86657466,294923
+T|Mg1|Zr-,Zr in lattice (alpha 1.19),400,580682167.4478068,271660
+T|Mg1|Zr-,Zr in lattice (alpha 1.19),450,1956872932.8742807,230285
+T|Mg1|Zr-,Zr in lattice (alpha 1.19),500,5234394966.845261,220897
+T|Mg1|Zr-,Zr in lattice (alpha 1.19),600,23800230588.050655,212586
+T|Mg1|Zr-,Zr in lattice (alpha 1.19),700,67134863301.103775,223086
+T|Mg1|Zr-,Zr in lattice (alpha 1.19),850,195071426373.8343,336267
+T|Mg1|Zr-|vac,Mg only (alpha 0.58),250,25033276925.031517,106419
+T|Mg1|Zr-|vac,Mg only (alpha 0.58),300,76870204119.50806,115740
+T|Mg1|Zr-|vac,Mg only (alpha 0.58),350,171148816025.3108,105148
+T|Mg1|Zr-|vac,Mg only (alpha 0.58),400,314999930295.658,94268
+T|Mg1|Zr-|vac,Mg only (alpha 0.58),450,499747403062.7681,96872
+T|Mg1|Zr-|vac,Mg only (alpha 0.58),500,732689089874.1412,81164
+T|Mg1|Zr-|vac,Mg only (alpha 0.58),600,1299537676564.6775,57673
+T|Mg1|Zr-|vac,Mg only (alpha 0.58),700,1955710651510.2378,40511
+T|Mg1|Zr-|vac,Mg only (alpha 0.58),850,2989101696075.5474,25501
+T|Mg1|Zr-|vac,Zr in lattice (alpha 1.19),250,24739209480.863556,280330
+T|Mg1|Zr-|vac,Zr in lattice (alpha 1.19),300,76770156257.20032,267901
+T|Mg1|Zr-|vac,Zr in lattice (alpha 1.19),350,172020837031.07965,258620
+T|Mg1|Zr-|vac,Zr in lattice (alpha 1.19),400,312746709477.7781,239938
+T|Mg1|Zr-|vac,Zr in lattice (alpha 1.19),450,498885818516.53546,215842
+T|Mg1|Zr-|vac,Zr in lattice (alpha 1.19),500,723453846994.6028,260221
+T|Mg1|Zr-|vac,Zr in lattice (alpha 1.19),600,1277432628948.31,240303
+T|Mg1|Zr-|vac,Zr in lattice (alpha 1.19),700,1894305970673.1973,203120
+T|Mg1|Zr-|vac,Zr in lattice (alpha 1.19),850,2897347053886.9927,188672
+T|Mg1|Zr1,Zr in lattice (alpha 1.19),250,160549258358.13702,1140879
+T|Mg1|Zr1,Zr in lattice (alpha 1.19),300,363756970751.5264,1133239
+T|Mg1|Zr1,Zr in lattice (alpha 1.19),350,651661692042.3257,1008022
+T|Mg1|Zr1,Zr in lattice (alpha 1.19),400,1007510183045.8894,1000399
+T|Mg1|Zr1,Zr in lattice (alpha 1.19),450,1405847894567.9805,947368
+T|Mg1|Zr1,Zr in lattice (alpha 1.19),500,1847056964573.5269,979354
+T|Mg1|Zr1,Zr in lattice (alpha 1.19),600,2792193786512.139,921717
+T|Mg1|Zr1,Zr in lattice (alpha 1.19),700,3708334439013.861,925460
+T|Mg1|Zr1,Zr in lattice (alpha 1.19),850,5055907037154.143,903085
+T|Mg1|Zr1|vac,Zr in lattice (alpha 1.19),250,164930344066.7468,179
+T|Mg1|Zr1|vac,Zr in lattice (alpha 1.19),300,334675919506.5951,184
+T|Mg1|Zr1|vac,Zr in lattice (alpha 1.19),350,615901646334.7197,290
+T|Mg1|Zr1|vac,Zr in lattice (alpha 1.19),400,1092007806844.2412,175
+T|Mg1|Zr1|vac,Zr in lattice (alpha 1.19),450,1584378716788.3303,127
+T|Mg1|Zr1|vac,Zr in lattice (alpha 1.19),500,1958604676264.822,108
+T|Mg1|Zr1|vac,Zr in lattice (alpha 1.19),600,2869382136368.643,250
+T|Mg1|Zr1|vac,Zr in lattice (alpha 1.19),700,4224049899510.1675,218
+T|Mg1|Zr1|vac,Zr in lattice (alpha 1.19),850,5706678625893.53,356
+T|Mg1|Zr2,Zr in lattice (alpha 1.19),250,2735172210272.7324,6586
+T|Mg1|Zr2,Zr in lattice (alpha 1.19),300,3344531812780.8394,14626
+T|Mg1|Zr2,Zr in lattice (alpha 1.19),350,3781639572687.4775,23370
+T|Mg1|Zr2,Zr in lattice (alpha 1.19),400,4127795916965.5605,39363
+T|Mg1|Zr2,Zr in lattice (alpha 1.19),450,4263031208737.516,55305
+T|Mg1|Zr2,Zr in lattice (alpha 1.19),500,4568102070092.512,76724
+T|Mg1|Zr2,Zr in lattice (alpha 1.19),600,4982250050689.374,120044
+T|Mg1|Zr2,Zr in lattice (alpha 1.19),700,5292044667715.977,167503
+T|Mg1|Zr2,Zr in lattice (alpha 1.19),850,5718449182193.825,231896
+T|Mg1|Zr2|vac,Zr in lattice (alpha 1.19),250,126951214804.29408,1654
+T|Mg1|Zr2|vac,Zr in lattice (alpha 1.19),300,295799468600.9999,2218
+T|Mg1|Zr2|vac,Zr in lattice (alpha 1.19),350,492497793890.51135,2489
+T|Mg1|Zr2|vac,Zr in lattice (alpha 1.19),400,766431150347.3627,2277
+T|Mg1|Zr2|vac,Zr in lattice (alpha 1.19),450,1150874262269.7524,2074
+T|Mg1|Zr2|vac,Zr in lattice (alpha 1.19),500,1465451130989.125,2533
+T|Mg1|Zr2|vac,Zr in lattice (alpha 1.19),600,2320034144386.601,4041
+T|Mg1|Zr2|vac,Zr in lattice (alpha 1.19),700,3223632291716.063,2948
+T|Mg1|Zr2|vac,Zr in lattice (alpha 1.19),850,4290121523135.9575,3934
+T|Mg1|Zr3,Zr in lattice (alpha 1.19),250,945131.989146895,8949
+T|Mg1|Zr3,Zr in lattice (alpha 1.19),300,16301350.623523287,7567
+T|Mg1|Zr3,Zr in lattice (alpha 1.19),350,133218384.45106688,7360
+T|Mg1|Zr3,Zr in lattice (alpha 1.19),400,660884410.406723,7988
+T|Mg1|Zr3,Zr in lattice (alpha 1.19),450,2116868168.8810518,7062
+T|Mg1|Zr3,Zr in lattice (alpha 1.19),500,6343741544.448486,6706
+T|Mg1|Zr3,Zr in lattice (alpha 1.19),600,26972591585.075733,8704
+T|Mg1|Zr3,Zr in lattice (alpha 1.19),700,74221356989.39284,12421
+T|Mg1|Zr3,Zr in lattice (alpha 1.19),850,207148966016.05356,26120
+T|Mg1|Zr3|vac,Zr in lattice (alpha 1.19),250,25004109454.22709,4280
+T|Mg1|Zr3|vac,Zr in lattice (alpha 1.19),300,76198767326.08809,3514
+T|Mg1|Zr3|vac,Zr in lattice (alpha 1.19),350,170492488450.62018,4443
+T|Mg1|Zr3|vac,Zr in lattice (alpha 1.19),400,308322540549.5144,5611
+T|Mg1|Zr3|vac,Zr in lattice (alpha 1.19),450,493868635774.82153,5842
+T|Mg1|Zr3|vac,Zr in lattice (alpha 1.19),500,726446819293.4485,6095
+T|Mg1|Zr3|vac,Zr in lattice (alpha 1.19),600,1223634144304.8208,6900
+T|Mg1|Zr3|vac,Zr in lattice (alpha 1.19),700,1899026946918.0474,4611
+T|Mg1|Zr3|vac,Zr in lattice (alpha 1.19),850,2867953025011.954,6715
+T|Mg2|Zr-,Mg only (alpha 0.58),250,3243718460.5021815,304228
+T|Mg2|Zr-,Mg only (alpha 0.58),300,14380263836.063496,362585
+T|Mg2|Zr-,Mg only (alpha 0.58),350,41998872165.2872,395829
+T|Mg2|Zr-,Mg only (alpha 0.58),400,94251268108.97115,439187
+T|Mg2|Zr-,Mg only (alpha 0.58),450,177130593255.8822,478284
+T|Mg2|Zr-,Mg only (alpha 0.58),500,292275337923.67017,538413
+T|Mg2|Zr-,Mg only (alpha 0.58),600,627395929791.1376,638429
+T|Mg2|Zr-,Mg only (alpha 0.58),700,1068398699917.3163,718607
+T|Mg2|Zr-,Mg only (alpha 0.58),850,1892451366210.411,777474
+T|Mg2|Zr-,Zr in lattice (alpha 1.19),250,471536623.7387924,312736
+T|Mg2|Zr-,Zr in lattice (alpha 1.19),300,2671405952.359932,269795
+T|Mg2|Zr-,Zr in lattice (alpha 1.19),350,9476852576.9584,236947
+T|Mg2|Zr-,Zr in lattice (alpha 1.19),400,24456777573.45622,230580
+T|Mg2|Zr-,Zr in lattice (alpha 1.19),450,52114021830.14475,213281
+T|Mg2|Zr-,Zr in lattice (alpha 1.19),500,95091715854.9897,210356
+T|Mg2|Zr-,Zr in lattice (alpha 1.19),600,242067453108.0998,214063
+T|Mg2|Zr-,Zr in lattice (alpha 1.19),700,477860120974.46246,250052
+T|Mg2|Zr-,Zr in lattice (alpha 1.19),850,977523207325.0153,424356
+T|Mg2|Zr-|vac,Mg only (alpha 0.58),250,25147570377.113102,352112
+T|Mg2|Zr-|vac,Mg only (alpha 0.58),300,77779549632.42818,367713
+T|Mg2|Zr-|vac,Mg only (alpha 0.58),350,172919114926.91327,351557
+T|Mg2|Zr-|vac,Mg only (alpha 0.58),400,316840020750.378,333412
+T|Mg2|Zr-|vac,Mg only (alpha 0.58),450,505554546676.34174,313820
+T|Mg2|Zr-|vac,Mg only (alpha 0.58),500,733843768928.5027,279252
+T|Mg2|Zr-|vac,Mg only (alpha 0.58),600,1303807051909.46,192686
+T|Mg2|Zr-|vac,Mg only (alpha 0.58),700,1949358095384.454,133870
+T|Mg2|Zr-|vac,Mg only (alpha 0.58),850,3006759822166.7266,83111
+T|Mg2|Zr-|vac,Zr in lattice (alpha 1.19),250,24782624272.335823,667861
+T|Mg2|Zr-|vac,Zr in lattice (alpha 1.19),300,76965849573.49501,631016
+T|Mg2|Zr-|vac,Zr in lattice (alpha 1.19),350,171392981863.30844,667064
+T|Mg2|Zr-|vac,Zr in lattice (alpha 1.19),400,311369399468.5576,645703
+T|Mg2|Zr-|vac,Zr in lattice (alpha 1.19),450,498281377026.537,597486
+T|Mg2|Zr-|vac,Zr in lattice (alpha 1.19),500,723783986214.056,679320
+T|Mg2|Zr-|vac,Zr in lattice (alpha 1.19),600,1273453305296.7095,622391
+T|Mg2|Zr-|vac,Zr in lattice (alpha 1.19),700,1885259910752.6262,543509
+T|Mg2|Zr-|vac,Zr in lattice (alpha 1.19),850,2898234446959.6294,528629
+T|Mg2|Zr1,Zr in lattice (alpha 1.19),250,162156858735.5209,3572731
+T|Mg2|Zr1,Zr in lattice (alpha 1.19),300,367891620583.4874,3509390
+T|Mg2|Zr1,Zr in lattice (alpha 1.19),350,656997434340.7412,3268981
+T|Mg2|Zr1,Zr in lattice (alpha 1.19),400,1015056565178.5635,3297452
+T|Mg2|Zr1,Zr in lattice (alpha 1.19),450,1418084871036.9482,3237539
+T|Mg2|Zr1,Zr in lattice (alpha 1.19),500,1855408585020.8474,3266258
+T|Mg2|Zr1,Zr in lattice (alpha 1.19),600,2798456687484.225,3165649
+T|Mg2|Zr1,Zr in lattice (alpha 1.19),700,3721212006140.3125,3098070
+T|Mg2|Zr1,Zr in lattice (alpha 1.19),850,5068942851042.425,2932259
+T|Mg2|Zr1|vac,Zr in lattice (alpha 1.19),250,172157840329.647,3441
+T|Mg2|Zr1|vac,Zr in lattice (alpha 1.19),300,399090468804.3479,4031
+T|Mg2|Zr1|vac,Zr in lattice (alpha 1.19),350,730338879471.0195,4432
+T|Mg2|Zr1|vac,Zr in lattice (alpha 1.19),400,1070175541533.7225,5376
+T|Mg2|Zr1|vac,Zr in lattice (alpha 1.19),450,1565389255060.6633,2435
+T|Mg2|Zr1|vac,Zr in lattice (alpha 1.19),500,2146128088584.4492,4817
+T|Mg2|Zr1|vac,Zr in lattice (alpha 1.19),600,3193244392310.915,5944
+T|Mg2|Zr1|vac,Zr in lattice (alpha 1.19),700,4352659919863.039,3170
+T|Mg2|Zr1|vac,Zr in lattice (alpha 1.19),850,6297863295200.715,4093
+T|Mg2|Zr2,Zr in lattice (alpha 1.19),250,2740048774203.8623,2478
+T|Mg2|Zr2,Zr in lattice (alpha 1.19),300,3260107375335.916,3096
+T|Mg2|Zr2,Zr in lattice (alpha 1.19),350,3522578433932.1655,3711
+T|Mg2|Zr2,Zr in lattice (alpha 1.19),400,3845081578458.34,5695
+T|Mg2|Zr2,Zr in lattice (alpha 1.19),450,4259642133029.8193,9737
+T|Mg2|Zr2,Zr in lattice (alpha 1.19),500,4640396964911.592,15292
+T|Mg2|Zr2,Zr in lattice (alpha 1.19),600,5028572702792.008,34522
+T|Mg2|Zr2,Zr in lattice (alpha 1.19),700,5334871292679.456,62097
+T|Mg2|Zr2,Zr in lattice (alpha 1.19),850,5870559771297.3125,120004
+T|Mg2|Zr2|vac,Zr in lattice (alpha 1.19),250,124028940288.50377,6903
+T|Mg2|Zr2|vac,Zr in lattice (alpha 1.19),300,278085847548.235,8586
+T|Mg2|Zr2|vac,Zr in lattice (alpha 1.19),350,490910403024.0054,8155
+T|Mg2|Zr2|vac,Zr in lattice (alpha 1.19),400,790307411443.576,8708
+T|Mg2|Zr2|vac,Zr in lattice (alpha 1.19),450,1110267304197.7495,11324
+T|Mg2|Zr2|vac,Zr in lattice (alpha 1.19),500,1490721536907.3174,10492
+T|Mg2|Zr2|vac,Zr in lattice (alpha 1.19),600,2268208951812.0938,12196
+T|Mg2|Zr2|vac,Zr in lattice (alpha 1.19),700,3136121593394.389,13058
+T|Mg2|Zr2|vac,Zr in lattice (alpha 1.19),850,4404427626815.673,16024
+T|Mg2|Zr3,Zr in lattice (alpha 1.19),250,659627382.178611,8911
+T|Mg2|Zr3,Zr in lattice (alpha 1.19),300,3481351215.8250895,9568
+T|Mg2|Zr3,Zr in lattice (alpha 1.19),350,12841656613.534355,8751
+T|Mg2|Zr3,Zr in lattice (alpha 1.19),400,30877200804.433132,9285
+T|Mg2|Zr3,Zr in lattice (alpha 1.19),450,68076497918.70841,8232
+T|Mg2|Zr3,Zr in lattice (alpha 1.19),500,124154596906.39839,9036
+T|Mg2|Zr3,Zr in lattice (alpha 1.19),600,321388188397.69055,11120
+T|Mg2|Zr3,Zr in lattice (alpha 1.19),700,598057531595.1698,16078
+T|Mg2|Zr3,Zr in lattice (alpha 1.19),850,1184844095247.146,37209
+T|Mg2|Zr3|vac,Zr in lattice (alpha 1.19),250,25056575532.7577,15148
+T|Mg2|Zr3|vac,Zr in lattice (alpha 1.19),300,76310340974.36885,17946
+T|Mg2|Zr3|vac,Zr in lattice (alpha 1.19),350,173006173387.14346,15188
+T|Mg2|Zr3|vac,Zr in lattice (alpha 1.19),400,312816988741.6775,22537
+T|Mg2|Zr3|vac,Zr in lattice (alpha 1.19),450,501321577658.98047,23574
+T|Mg2|Zr3|vac,Zr in lattice (alpha 1.19),500,719560897299.7959,25605
+T|Mg2|Zr3|vac,Zr in lattice (alpha 1.19),600,1282037899352.2214,28180
+T|Mg2|Zr3|vac,Zr in lattice (alpha 1.19),700,1897520359770.1702,23742
+T|Mg2|Zr3|vac,Zr in lattice (alpha 1.19),850,2899947351902.0454,32150
+T|Mg3|Zr-,Mg only (alpha 0.58),250,2669093632.551673,218420
+T|Mg3|Zr-,Mg only (alpha 0.58),300,12590928787.914663,290989
+T|Mg3|Zr-,Mg only (alpha 0.58),350,38289157230.157295,344161
+T|Mg3|Zr-,Mg only (alpha 0.58),400,88103670422.09099,401014
+T|Mg3|Zr-,Mg only (alpha 0.58),450,168056911980.21063,454730
+T|Mg3|Zr-,Mg only (alpha 0.58),500,281819707936.25885,522160
+T|Mg3|Zr-,Mg only (alpha 0.58),600,610673331560.5162,662043
+T|Mg3|Zr-,Mg only (alpha 0.58),700,1049561111492.2191,768425
+T|Mg3|Zr-,Mg only (alpha 0.58),850,1870184205636.4824,862422
+T|Mg3|Zr-,Zr in lattice (alpha 1.19),250,228538232.3209041,112629
+T|Mg3|Zr-,Zr in lattice (alpha 1.19),300,1652621820.81588,134638
+T|Mg3|Zr-,Zr in lattice (alpha 1.19),350,6567879646.565769,143002
+T|Mg3|Zr-,Zr in lattice (alpha 1.19),400,18839557313.226955,145598
+T|Mg3|Zr-,Zr in lattice (alpha 1.19),450,41707535474.42199,160033
+T|Mg3|Zr-,Zr in lattice (alpha 1.19),500,81521606023.1553,164893
+T|Mg3|Zr-,Zr in lattice (alpha 1.19),600,222790028584.96512,188148
+T|Mg3|Zr-,Zr in lattice (alpha 1.19),700,443159815665.2662,233907
+T|Mg3|Zr-,Zr in lattice (alpha 1.19),850,940871037153.9734,423233
+T|Mg3|Zr-|vac,Mg only (alpha 0.58),250,24809796252.86164,526877
+T|Mg3|Zr-|vac,Mg only (alpha 0.58),300,77007132715.81364,557549
+T|Mg3|Zr-|vac,Mg only (alpha 0.58),350,172242523280.97568,551448
+T|Mg3|Zr-|vac,Mg only (alpha 0.58),400,310921875345.0569,530537
+T|Mg3|Zr-|vac,Mg only (alpha 0.58),450,499093857220.4464,475750
+T|Mg3|Zr-|vac,Mg only (alpha 0.58),500,726000236078.3759,433766
+T|Mg3|Zr-|vac,Mg only (alpha 0.58),600,1285527761618.4888,300119
+T|Mg3|Zr-|vac,Mg only (alpha 0.58),700,1909474372952.0308,198205
+T|Mg3|Zr-|vac,Mg only (alpha 0.58),850,2956278447623.0415,117716
+T|Mg3|Zr-|vac,Zr in lattice (alpha 1.19),250,24752447337.027363,570497
+T|Mg3|Zr-|vac,Zr in lattice (alpha 1.19),300,76891243463.41185,586259
+T|Mg3|Zr-|vac,Zr in lattice (alpha 1.19),350,171146746666.77466,619077
+T|Mg3|Zr-|vac,Zr in lattice (alpha 1.19),400,312114929511.2988,579066
+T|Mg3|Zr-|vac,Zr in lattice (alpha 1.19),450,497203415514.96454,580285
+T|Mg3|Zr-|vac,Zr in lattice (alpha 1.19),500,722576036513.0613,580351
+T|Mg3|Zr-|vac,Zr in lattice (alpha 1.19),600,1272496050635.4753,564375
+T|Mg3|Zr-|vac,Zr in lattice (alpha 1.19),700,1889120940970.6663,516742
+T|Mg3|Zr-|vac,Zr in lattice (alpha 1.19),850,2884194611131.37,511059
+T|Mg3|Zr1,Zr in lattice (alpha 1.19),250,160961823321.51196,4219110
+T|Mg3|Zr1,Zr in lattice (alpha 1.19),300,365844003190.564,4376091
+T|Mg3|Zr1,Zr in lattice (alpha 1.19),350,652697345669.9034,4428070
+T|Mg3|Zr1,Zr in lattice (alpha 1.19),400,1005012671762.1243,4487032
+T|Mg3|Zr1,Zr in lattice (alpha 1.19),450,1409325064334.6855,4467438
+T|Mg3|Zr1,Zr in lattice (alpha 1.19),500,1849757021016.6926,4298688
+T|Mg3|Zr1,Zr in lattice (alpha 1.19),600,2785429290757.9917,4212393
+T|Mg3|Zr1,Zr in lattice (alpha 1.19),700,3703787859428.694,4158476
+T|Mg3|Zr1,Zr in lattice (alpha 1.19),850,5031462849251.227,3840658
+T|Mg3|Zr1|vac,Zr in lattice (alpha 1.19),250,168373773583.8481,5803
+T|Mg3|Zr1|vac,Zr in lattice (alpha 1.19),300,387545093384.74164,6780
+T|Mg3|Zr1|vac,Zr in lattice (alpha 1.19),350,702066076066.3143,5215
+T|Mg3|Zr1|vac,Zr in lattice (alpha 1.19),400,1072176702437.0342,5171
+T|Mg3|Zr1|vac,Zr in lattice (alpha 1.19),450,1497546349405.9934,4980
+T|Mg3|Zr1|vac,Zr in lattice (alpha 1.19),500,2122427279635.6514,3980
+T|Mg3|Zr1|vac,Zr in lattice (alpha 1.19),600,3136325475713.539,6256
+T|Mg3|Zr1|vac,Zr in lattice (alpha 1.19),700,4206590107939.945,3898
+T|Mg3|Zr1|vac,Zr in lattice (alpha 1.19),850,5819424015858.062,6062
+T|Mg3|Zr2,Zr in lattice (alpha 1.19),250,2560058239653.6123,1763
+T|Mg3|Zr2,Zr in lattice (alpha 1.19),300,3174434252331.969,2748
+T|Mg3|Zr2,Zr in lattice (alpha 1.19),350,3454469120598.924,4271
+T|Mg3|Zr2,Zr in lattice (alpha 1.19),400,3822139451516.149,7452
+T|Mg3|Zr2,Zr in lattice (alpha 1.19),450,4222736497160.502,13741
+T|Mg3|Zr2,Zr in lattice (alpha 1.19),500,4693557378772.274,21701
+T|Mg3|Zr2,Zr in lattice (alpha 1.19),600,5030683000249.487,49061
+T|Mg3|Zr2,Zr in lattice (alpha 1.19),700,5352170931386.039,90664
+T|Mg3|Zr2,Zr in lattice (alpha 1.19),850,5963305653274.267,171107
+T|Mg3|Zr2|vac,Zr in lattice (alpha 1.19),250,135962172907.6437,9425
+T|Mg3|Zr2|vac,Zr in lattice (alpha 1.19),300,296311696149.791,12565
+T|Mg3|Zr2|vac,Zr in lattice (alpha 1.19),350,519493465833.017,12300
+T|Mg3|Zr2|vac,Zr in lattice (alpha 1.19),400,785316764244.3893,15565
+T|Mg3|Zr2|vac,Zr in lattice (alpha 1.19),450,1134893323077.7764,16919
+T|Mg3|Zr2|vac,Zr in lattice (alpha 1.19),500,1549923147153.5232,17413
+T|Mg3|Zr2|vac,Zr in lattice (alpha 1.19),600,2316692037529.094,18916
+T|Mg3|Zr2|vac,Zr in lattice (alpha 1.19),700,3152232973806.264,19500
+T|Mg3|Zr2|vac,Zr in lattice (alpha 1.19),850,4524622350711.633,21457
+T|Mg3|Zr3,Zr in lattice (alpha 1.19),250,738265634.9665812,8379
+T|Mg3|Zr3,Zr in lattice (alpha 1.19),300,3956986244.0808487,9576
+T|Mg3|Zr3,Zr in lattice (alpha 1.19),350,14939801664.800747,9305
+T|Mg3|Zr3,Zr in lattice (alpha 1.19),400,36319032777.82695,9280
+T|Mg3|Zr3,Zr in lattice (alpha 1.19),450,78225111059.53249,9344
+T|Mg3|Zr3,Zr in lattice (alpha 1.19),500,146425523657.36197,10110
+T|Mg3|Zr3,Zr in lattice (alpha 1.19),600,344654066149.67773,12627
+T|Mg3|Zr3,Zr in lattice (alpha 1.19),700,628487431802.3915,18738
+T|Mg3|Zr3,Zr in lattice (alpha 1.19),850,1283786702974.8525,42339
+T|Mg3|Zr3|vac,Zr in lattice (alpha 1.19),250,24953638689.578037,22564
+T|Mg3|Zr3|vac,Zr in lattice (alpha 1.19),300,75973163067.35686,28228
+T|Mg3|Zr3|vac,Zr in lattice (alpha 1.19),350,169391513861.19876,25133
+T|Mg3|Zr3|vac,Zr in lattice (alpha 1.19),400,318337012605.75604,25539
+T|Mg3|Zr3|vac,Zr in lattice (alpha 1.19),450,502978468960.14417,38571
+T|Mg3|Zr3|vac,Zr in lattice (alpha 1.19),500,725728699686.9169,31369
+T|Mg3|Zr3|vac,Zr in lattice (alpha 1.19),600,1273785381777.1833,34660
+T|Mg3|Zr3|vac,Zr in lattice (alpha 1.19),700,1912594782683.1272,37906
+T|Mg3|Zr3|vac,Zr in lattice (alpha 1.19),850,2948317520735.058,36025
